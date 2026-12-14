@@ -11,7 +11,8 @@ window.PORTAL = {
   subjects: [
     { id: 'math', name: '數學', icon: '📐', color: '#ffd84d',
       sites: [
-        { name: '高中數學', repo: 'senior-high-math', note: '高中・龍騰版' }
+        { name: '高中數學', repo: 'senior-high-math', note: '高中・龍騰版' },
+        { name: '高中微積分', repo: 'senior-high-calculus', note: '高中・數學甲（選修）' }
       ] },
     { id: 'physics', name: '物理', icon: '🧲', color: '#7aa8ff',
       sites: [
