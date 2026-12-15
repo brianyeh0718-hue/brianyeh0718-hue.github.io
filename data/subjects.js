@@ -9,6 +9,10 @@
 window.PORTAL = {
   title: '互動教學網',
   subjects: [
+    { id: 'chinese', name: '國文', icon: '📖', color: '#ff8f6b',
+      sites: [
+        { name: '高中國文', repo: 'senior-high-chinese', note: '高中・翰林版' }
+      ] },
     { id: 'math', name: '數學', icon: '📐', color: '#ffd84d',
       sites: [
         { name: '高中數學', repo: 'senior-high-math', note: '高中・龍騰版' },
